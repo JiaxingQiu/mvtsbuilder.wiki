@@ -5,8 +5,8 @@ Documenting essential command lines to build and release each new version of the
 `$ git add .` <br/>
 `$ git commit -m "fix/feat: ...."`<br>
 `$ semantic-release version`<br>
-`$ git tag --list` <be>
-`$ ~/.local/bin/poetry install` <br>
+`$ git tag --list` <br>
+`$ ~/.local/bin/poetry install`<br>
 `$ cd docs`<br>
 `$ make clean html` <br>
 `$ git push` <br>
@@ -14,5 +14,6 @@ Documenting essential command lines to build and release each new version of the
 `$ ~/.local/bin/poetry build` <br>
 `$ ~/.local/bin/poetry config repositories.test-pypi https://test.pypi.org/legacy/` <br>
 `$ ~/.local/bin/poetry publish -r test-pypi -u JiaxingQiu -p Q********3` <br>
+`python3.9 -m pip install --index-url https://test.pypi.org/simple/ mvtsbuilder`
 
 
