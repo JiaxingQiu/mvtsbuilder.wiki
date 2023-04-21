@@ -15,10 +15,22 @@ Documenting essential command lines to build and release each new version of the
 `$ ~/.local/bin/poetry config repositories.test-pypi https://test.pypi.org/legacy/` <br>
 `$ ~/.local/bin/poetry publish -r test-pypi -u JiaxingQiu -p Q********3` <br>
 Pitt: <br>
+
+in terminal 
+
 `python3.9 -m pip install --index-url https://test.pypi.org/simple/ mvtsbuilder` <br>
 `(joy)... $conda activate joy` <br>
 `(joy)... $conda install ipykernel` <br>
 `(joy)... $ipython kernel install --user --name=joy` <br>
+`(joy)... $python3.9` <br>
+in python
+`>>> import pandas as pd` <br>
+`>>> import mvtsbuilder` <br>
+`>>> df = pd.read_csv("...sepsis_clean.csv")` <br>
+`>>> prj = mvtsbuilder.Project("/ihome/mladi/qiuj/case_pitt")` <br>
+`>>> prj.def_episode(4*24*60, 3*24*60, 60, 0, 7*24*60)` <br>
+`>>> prj.build_mvts(source=df, frac=1, replace=False)` <br>
+`>>> prj.mvts_df.to_csv("...)` <br>
 
 
 
