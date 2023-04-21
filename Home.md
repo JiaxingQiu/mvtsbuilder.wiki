@@ -23,6 +23,7 @@ in terminal
 `(joy)... $conda install ipykernel` <br>
 `(joy)... $ipython kernel install --user --name=joy` <br>
 `(joy)... $python3.9` <br>
+
 in python
 `>>> import pandas as pd` <br>
 `>>> import mvtsbuilder` <br>
