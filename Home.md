@@ -15,17 +15,15 @@ Documenting essential command lines to build and release each new version of the
 `$ ~/.local/bin/poetry build` <br>
 `$ ~/.local/bin/poetry config repositories.test-pypi https://test.pypi.org/legacy/` <br>
 `$ ~/.local/bin/poetry publish -r test-pypi -u JiaxingQiu -p Q********3` <br>
+
+
+
 Pitt: <br>
-
-in terminal 
-
-`python3.9 -m pip install --index-url https://test.pypi.org/simple/ mvtsbuilder` <br>
+`$python3.9 -m pip install --index-url https://test.pypi.org/simple/ mvtsbuilder` <br>
 `(joy)... $conda activate joy` <br>
 `(joy)... $conda install ipykernel` <br>
 `(joy)... $ipython kernel install --user --name=joy` <br>
 `(joy)... $python3.9` <br>
-
-in python
 `>>> import pandas as pd` <br>
 `>>> import mvtsbuilder` <br>
 `>>> df = pd.read_csv("...sepsis_clean.csv")` <br>
