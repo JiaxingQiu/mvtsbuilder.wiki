@@ -20,8 +20,8 @@ Documenting essential command lines to build and release each new version of the
 
 Pitt: <br>
 `$conda update --all` <br/>
-`conda create --name <your-env-name> python=3.9 -y`<br>
-`conda activate <your-env-name>` <br> 
+`$conda create --name <your-env-name> python=3.9 -y`<br>
+`$conda activate <your-env-name>` <br> 
 `$python3.9 -m pip install --index-url https://test.pypi.org/simple/ mvtsbuilder` <br>
 `(joy)... $conda activate joy` <br>
 `(joy)... $conda install ipykernel` <br>
