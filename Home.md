@@ -1,7 +1,8 @@
 Welcome to the mvtsbuilder wiki!
 
 Documenting essential command lines to build and release each new version of the package.
-
+`$ cd Docum.../mvtsbuilder` <br/>
+`$ conda activate mvtsbuidler` <br/>
 `$ git add .` <br/>
 `$ git commit -m "fix/feat: ...."`<br>
 `$ semantic-release version`<br>
